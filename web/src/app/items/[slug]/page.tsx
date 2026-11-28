@@ -12,6 +12,7 @@ import { categoryForType } from "@/lib/categories";
 import { getHistoryForSlug } from "@/lib/marketHistory";
 import { currentMarketPrice } from "@/lib/marketPrice";
 import type { Item } from "@/lib/types";
+import { SITE } from "@/lib/site";
 import {
   ItemDetailClient,
   type RankSibling,
@@ -29,8 +30,6 @@ function computeBaseMatsCost(item: Item): number {
   }
   return total;
 }
-
-const SITE = "https://nodiatis-crafting.vercel.app";
 
 export function generateStaticParams() {
   return allItemSlugs().map((slug) => ({ slug }));

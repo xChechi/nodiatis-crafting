@@ -1,7 +1,6 @@
 import { Suspense } from "react";
 import { PlannerClient } from "./PlannerClient";
-
-const SITE = "https://nodiatis-crafting.vercel.app";
+import { SITE } from "@/lib/site";
 
 export const metadata = {
   title: "Planner",

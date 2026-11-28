@@ -1,8 +1,7 @@
 import type { MetadataRoute } from "next";
 import { CATEGORIES } from "@/lib/categories";
 import { allItemSlugs } from "@/lib/data";
-
-const SITE = "https://nodiatis-crafting.vercel.app";
+import { SITE } from "@/lib/site";
 
 // Build-time stamp: frozen at module load so all routes get the same lastModified
 // across one deploy. This avoids per-request churn that triggers needless re-crawls.

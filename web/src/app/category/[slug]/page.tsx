@@ -5,8 +5,7 @@ import { allItems, allMaterialTypes } from "@/lib/data";
 import { allArmorSubtypes, allOtherSubtypes, allWeaponSubtypes, allPotionSubtypes, allGemColors, gemsByEffectTag, gemCountsByRarity } from "@/lib/subtypes";
 import { isUptierVariant } from "@/lib/uptier";
 import { CategoryClient } from "./CategoryClient";
-
-const SITE = "https://nodiatis-crafting.vercel.app";
+import { SITE } from "@/lib/site";
 import { MaterialsLanding } from "../materials/MaterialsLanding";
 import { ArmorLanding } from "../armor/ArmorLanding";
 import { WeaponsLanding } from "../weapons/WeaponsLanding";

@@ -82,7 +82,7 @@ export async function GET(
             display: "flex",
           }}
         >
-          nodiatis-crafting.vercel.app
+          nodiacraft.com
         </div>
       </div>
     ),

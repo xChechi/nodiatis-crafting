@@ -8,14 +8,13 @@ import { TopNav } from "@/components/TopNav";
 import { PageTransition } from "@/components/PageTransition";
 import { ErrorReporterMount } from "@/components/ErrorReporterMount";
 import { Analytics } from "@vercel/analytics/next";
+import { SITE } from "@/lib/site";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans-loaded" });
 const cinzel = Cinzel({ subsets: ["latin"], variable: "--font-display-loaded" });
 
-const SITE_URL = "https://nodiatis-crafting.vercel.app";
-
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE_URL),
+  metadataBase: new URL(SITE),
   alternates: { canonical: "/" },
   title: {
     default: "Nodiatis Wiki & Crafting Calculator",
