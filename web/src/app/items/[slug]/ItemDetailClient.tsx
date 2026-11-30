@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { ChevronLeft, Heart, Plus, Minus, Coins, Weight, MapPin, TrendingUp, Layers, Package } from "lucide-react";
 import type { Item, RarityLabel } from "@/lib/types";
 import type { CraftingTreeNode } from "@/lib/craftingTree";

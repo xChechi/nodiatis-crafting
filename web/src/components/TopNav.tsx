@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { usePathname } from "next/navigation";
 import { Home, Heart, Calculator, Sparkles, Wand2 } from "lucide-react";
 import { useStorage } from "@/lib/storage";

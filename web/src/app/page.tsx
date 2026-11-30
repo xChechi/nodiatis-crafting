@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { ChevronRight, Sparkles } from "lucide-react";
 import { CATEGORIES, categoryForType } from "@/lib/categories";
 import { allItems, totalItemCount, totalRecipeCount } from "@/lib/data";

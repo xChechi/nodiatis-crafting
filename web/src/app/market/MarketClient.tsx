@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Image from "next/image";
 import { ArrowDown, ArrowUp } from "lucide-react";
 import { MarketSparkline } from "@/components/MarketSparkline";

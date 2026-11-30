@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { Sparkles, ExternalLink } from "lucide-react";
 import { totalItemCount, totalRecipeCount } from "@/lib/data";
 

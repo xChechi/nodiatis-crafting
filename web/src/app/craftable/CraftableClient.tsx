@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState, useTransition } from "react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { Wand2, Plus, X, AlertCircle, Calculator, Check, Save, Upload } from "lucide-react";
 import { generateSuggestions } from "@/lib/inventory";
 import { findCraftable, type SerializedMatch } from "@/lib/craftableActions";

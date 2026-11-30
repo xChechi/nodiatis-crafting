@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { ChevronLeft } from "lucide-react";
 import { TypeCard } from "@/app/_landings/CategoryLanding";
 import { allGemColors, gemIdentitiesForColor } from "@/lib/subtypes";
